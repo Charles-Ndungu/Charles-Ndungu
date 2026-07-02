@@ -65,7 +65,7 @@
 | Project | Description | Tech Stack | Live Demo |
 |---------|-------------|------------|-----------|
 | **[interdoc](https://github.com/Charles-Ndungu/interdoc)** | RAG-powered document Q&A with source citations | FastAPI, ChromaDB, Groq, Python | [Live](https://interdoc-1.onrender.com/docs) |
-| **[Appointment Tracker](https://github.com/Charles-Ndungu/appointment-tracker)** | FastAPI patient appointment management system | FastAPI, SQLAlchemy, SQLite | - |
+| **[Appointment Tracker](https://github.com/Charles-Ndungu/appointment_tracker_)** | FastAPI patient appointment management system | FastAPI, SQLAlchemy, SQLite | - |
 | **[Jumia Product Insights](https://github.com/Charles-Ndungu/Jumia-Product-Performance-Insights-Dashboard)** | Data-driven analysis of product performance | Python, Pandas, Data Visualization | - |
 | **[Product Performance Sales Analysis](https://github.com/Charles-Ndungu/Product-Performance-Sales-Analysis)** | Excel dashboard with interactive metrics | Excel, Dashboards, Business Analytics | - |
 
