@@ -5,7 +5,7 @@
 - 👯 I'm looking to collaborate on **open-source data & AI projects**
 - 💬 Ask me about **Python, FastAPI, RAG systems, or data analytics**
 - ⚡ Outside of tech: I enjoy doing research, F1, and exploring new technologies
-- 📫 How to reach me: Connect via [LinkedIn](https://linkedin.com/in/your-linkedin) or open an issue on my repos
+- 📫 How to reach me: Open an issue on my repos
 
 ---
 
@@ -80,14 +80,6 @@
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Charles-Ndungu&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </div>
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Charles%20Ndungu-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-linkedin)
-[![GitHub](https://img.shields.io/badge/GitHub-Charles--Ndungu-black?style=for-the-badge&logo=github)](https://github.com/Charles-Ndungu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Project-green?style=for-the-badge)](https://interdoc-1.onrender.com/docs)
 
 ---
 
