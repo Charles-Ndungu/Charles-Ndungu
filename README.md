@@ -1,21 +1,10 @@
-<!-- Header -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=46C2C4&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Charles+Ndungu;Data+Analyst+%26+Python+Developer;Building+AI-Powered+Applications" alt="Typing SVG" />
-</h1>
-
-<p align="center">
-  <strong>Building RAG applications with FastAPI, ChromaDB & Groq's Llama 3.3 | Data Analytics & Visualization</strong>
-</p>
-
----
-
 ## 🚀 About Me
 
 - 🔭 I'm currently building **AI-powered document intelligence systems** with RAG (Retrieval-Augmented Generation)
 - 🌱 I'm deepening my expertise in **FastAPI, ChromaDB, and LLM integrations**
 - 👯 I'm looking to collaborate on **open-source data & AI projects**
 - 💬 Ask me about **Python, FastAPI, RAG systems, or data analytics**
-- ⚡ Outside of tech: I enjoy football, gaming, and exploring new technologies
+- ⚡ Outside of tech: I enjoy doing research, F1, and exploring new technologies
 - 📫 How to reach me: Connect via [LinkedIn](https://linkedin.com/in/your-linkedin) or open an issue on my repos
 
 ---
@@ -36,6 +25,7 @@
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Interdoc-181717.svg?style=flat&logo=github)](https://github.com/Charles-Ndungu/interdoc)
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104.1-009688.svg)](https://fastapi.tiangolo.com/)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-0.4.24-yellow.svg)](https://www.trychroma.com/)
 
 ---
 
@@ -103,19 +93,4 @@
 
 <p align="center">
   <i>⭐️ From <a href="https://github.com/Charles-Ndungu">Charles Ndungu</a></i>
-</p>## Hi there 👋
-
-<!--
-**Charles-Ndungu/Charles-Ndungu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
