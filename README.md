@@ -1,25 +1,25 @@
-## 🚀 About Me
+##  About Me
 
-- 🔭 I'm currently building **AI-powered document intelligence systems** with RAG (Retrieval-Augmented Generation)
-- 🌱 I'm deepening my expertise in **FastAPI, ChromaDB, and LLM integrations**
-- 👯 I'm looking to collaborate on **open-source data & AI projects**
-- 💬 Ask me about **Python, FastAPI, RAG systems, or data analytics**
-- ⚡ Outside of tech: I enjoy doing research, F1, and exploring new technologies
-- 📫 How to reach me: Open an issue on my repos
+- I'm currently building **AI-powered document intelligence systems** with RAG (Retrieval-Augmented Generation)
+- I'm deepening my expertise in **FastAPI, ChromaDB, and LLM integrations**
+- I'm looking to collaborate on **open-source data & AI projects**
+- Ask me about **Python, FastAPI, RAG systems, or data analytics**
+- Outside of tech: I enjoy doing research, F1, and exploring new technologies
+- How to reach me: Open an issue on my repos
 
 ---
 
-## 🚀 Featured Project: Document Intelligence API
+## Featured Project: Document Intelligence API
 
 **Ask questions about your documents and get AI-powered answers with sources!**
 
 | Feature | Technology |
 |---------|------------|
-| 🔍 **Semantic Search** | ChromaDB vector database |
-| 🧠 **AI Answers** | Groq's Llama 3.3 70B |
-| 📄 **File Support** | PDF, TXT, DOCX |
-| 🌐 **Web Framework** | FastAPI |
-| 🚀 **Deployment** | Render |
+| **Semantic Search** | ChromaDB vector database |
+| **AI Answers** | Groq's Llama 3.3 70B |
+| **File Support** | PDF, TXT, DOCX |
+| **Web Framework** | FastAPI |
+| **Deployment** | Render |
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Interdoc-46C2C4.svg)](https://interdoc-1.onrender.com/docs)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Interdoc-181717.svg?style=flat&logo=github)](https://github.com/Charles-Ndungu/interdoc)
@@ -29,7 +29,7 @@
 
 ---
 
-## 🛠️ My Tech Stack
+## My Tech Stack
 
 ### Languages & Frameworks
 <p>
@@ -60,7 +60,7 @@
 
 ---
 
-## 📁 My Featured Projects
+## My Featured Projects
 
 | Project | Description | Tech Stack | Live Demo |
 |---------|-------------|------------|-----------|
@@ -84,5 +84,5 @@
 ---
 
 <p align="center">
-  <i>⭐️ From <a href="https://github.com/Charles-Ndungu">Charles Ndungu</a></i>
+  <i> From <a href="https://github.com/Charles-Ndungu">Charles Ndungu</a></i>
 </p>
